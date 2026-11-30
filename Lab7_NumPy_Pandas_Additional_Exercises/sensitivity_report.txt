@@ -1,0 +1,17 @@
+SECOM STATISTICAL ROBUSTNESS AND SENSITIVITY REPORT
+Student: Ladrera (TUPM-26-1132)
+Random Seed: 261132
+Bootstrap Repetitions: 220
+Selected Features: Feature_492, Feature_047, Feature_170, Feature_389, Feature_021
+Largest Change in Mean Difference: 1.6252
+Features with Changed Difference Sign: 0
+Features with Changed Ranking: 0
+Reproducibility Verified: True
+
+Interpretation:
+- Available-case analysis evaluates only observed records per feature, whereas median imputation
+  substitutes missing entries with the global feature median, shrinking variance and shifting group
+  means when missingness rates are high.
+- Stratified bootstrap 95% confidence intervals quantify sampling uncertainty within unequal Pass/Fail groups.
+- Features whose confidence intervals cross zero or whose rankings shift across preprocessing strategies
+  require cautious engineering interpretation before attributing manufacturing yield differences.
